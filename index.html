@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>transferNoClutter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.png">
+</head>
+<body>
+<p align=center><br>
+<a href="https://github.com/Lolo280374/transferNoClutter/"><img src="https://hackatime-badge.hackclub.com/U09CBF0DS4F/transferNoClutter"></a>
+<a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"></a>
+<a href="#npm-linux-macos-windows"><img src="https://img.shields.io/badge/os-linux-brightgreen"></a>
+<a href="#npm-linux-macos-windows"><img src="https://img.shields.io/badge/os-mac-brightgreen"></a>
+<a href="#npm-linux-macos-windows"><img src="https://img.shields.io/badge/os-windows-brightgreen"></a>
+<br></p>
+<p align="center"><br><a href="https://www.npmjs.com/package/transfernoclutter" title="npm downloads stats"><img src="https://img.shields.io/npm/dt/transfernoclutter" alt="npm downloads stats"></a>
+<a href="https://www.npmjs.com/package/transfernoclutter" title="npm version"><img src="https://img.shields.io/npm/v/transfernoclutter" alt="npm version"></a></p>
+<header>
+  <h1>transferNoClutter</h1>
+  <p>transfer files (even massives one) fully on your LAN, using a fully headless CLI tool!</p>
+</header>
+<main>
+  <p align="center"><a href="https://github.com/Lolo280374/transfernoclutter">check out the GitHub</a> - <a href="https://www.npmjs.com/package/transfernoclutter">check out on npm (package manager)</a></p>
+  <section class="showcase">
+    <h2>showcases</h2>
+    <p>the first video showcases the main file transfer part of the project, while the second video showcases the speedtest part.</p>
+    <video controls>
+      <source src="https://cdn.lolodotzip.tech/transfernoclutter/transfer_showcase.mp4" type="video/mp4">
+      what browser are you using? looks like the video can't load...
+    </video>
+    <video controls>
+      <source src="https://cdn.lolodotzip.tech/transfernoclutter/speedtest_showcase.mp4" type="video/mp4">
+      what browser are you using? looks like the video can't load...
+    </video>
+  </section>
+  <section>
+    <h2>compatibility</h2>
+    <p>this project works and can be installed on any device running nodeJS, that being mostly Linux, Windows, and macOS, but it can be installed on Android with terminal emulators for example!</p>
+    <p>compatibility with devices running anything else than macOS, Linux, or Windows has been untested and is gonna be random.</p>
+  </section>
+    <section>
+    <h2>features</h2>
+    <p>this project was originally meant to just be a file transfer tool, but it became a bit more than that! with this project, you may:</p>
+    <ul>
+      <li><b>transfer files</b> from a device to another, cross-platform, by just installing a npm package!</li>
+      <li><b>make sure the files didn't get corrupted</b> (that's not really a feature but it's a good thing to have ig)</li>
+      <li><b>test the max capabilities of your network card</b> with a fully LAN-based speedtest tool!</li>
+      <li><b>host a file sharing server and a speedtest server</b> fully headless, just on a CLI!</li>
+    </ul>
+  </section>
+  <section>
+    <h2>dependencies</h2>
+    <ul>
+      <li><b>NodeJS</b> (<a href="https://nodejs.org/en/download">install here</a>)</li>
+      <li><b>the npm package manager</b> (should be built in with nodeJS)</li>
+      <li><b>git</b> (only if you plan on installing from source)</li>
+    </ul>
+  </section>
+  <section>
+    <h2>quick installation with npm</h2>
+    <pre>
+      npm install -g transfernoclutter
+      transfer help
+      > should output the list of commands
+    </pre>
+    you're good to go!
+    <h2>manual installation from source</h2>
+    <pre>
+      git clone https://github.com/Lolo280374/transfernoclutter.git
+      cd transfernoclutter
+      npm install
+      npm link
+      transfer help
+      > should output the list of commands
+    </pre>
+    you're good to go! you can now get editing, or anything else you wanted to do from source!
+  </section>
+  <section>
+  <h2>the (full) list of commands</h2>
+  <p>i'm aware this might look overwhelming!! make sure to check the GitHub for more better layed-out information</p>
+  <h3>file sharing/transfer</h3>
+  <ul>
+    <li><b>transfer host [--path '/home/lolodotzip/hi']</b> : start a share server allowing you to recieve files on the device you start it on. you may use '--path' to recieve files to a specific path.</li>
+    <li><b>transfer discover</b> : lists all the devices currently hosting a share session on your LAN.</li>
+    <li><b>transfer send &lt;IP/ID/hostname&gt; &lt;filePath&gt; [--rename "newName"]</b> : sends the file you pass in the <filePath> argument to the device you specify. you may use the device's hostname, IP address, or ID (the last octet of the IP, e.g '31' for '192.168.1.31'). you can also use '--rename' to edit the file name the device will recieve.</li>
+  </ul>
+  <h3>speed testing</h3>
+  <ul>
+    <li><b>transfer speed info</b> : small reminder about the technical terms of Ethernet and it's designations.</li>
+    <li><b>transfer speed host</b> : start a speedtest server for another device to test it's max LAN speed.</li>
+    <li><b>transfer speed test &lt;IP/ID/hostname&gt;</b> : runs a 10 second test on the speedtest server host, testing the max possible speed. you may either use the host's IP address, hostname, or ID (the last octet of the IP, e.g '31' for '192.168.1.31').</li>
+  </ul>
+  </section>
+  <section>
+    <h2>privacy statement</h2>
+    <p>this tool dosen't collect any analytics of any sort, nor makes connections to the outside of the Internet. all the connections made are being made on your LAN (Local Area Network), meaning it's all private!</p>
+  </section>
+  <section>
+    <h2>license</h2>
+    <p>this project is licensed under the MIT license. you can check it <a href="https://github.com/Lolo280374/transfernoclutter/blob/master/LICENSE/">here.</a></p>
+    <p>if you have any questions about this project, please reach me <a href="mailto:lolodotzip@hackclub.app">at lolodotzip@hackclub.app</a></p>
+  </section>
+</main>
+</body>
+</html>
+
